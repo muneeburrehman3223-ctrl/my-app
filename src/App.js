@@ -3,15 +3,15 @@ import './App.css';
 import Navbar from './components/Navbar';
 import Alert from './components/Alert'
 
-import About from './components/About';
+// import About from './components/About';
 import TextForm from './components/TextForm';
 import React, { useState } from 'react';
-import {
-  BrowserRouter as Router,
-  Switch,
-  Route,
-  Link
-} from "react-router-dom";
+// import {
+//   BrowserRouter as Router,
+//   Switch,
+//   Route,
+//   Link
+// } from "react-router-dom";
 
 
 function App() {
@@ -45,20 +45,20 @@ function App() {
 }
   return (
     <>
-    <Router>
+    {/* <Router> */}
       <Navbar title = "TextUtils" aboutText = "About TextUtils" mode = {mode} toggleMode = {toggleMode}/>
       <Alert alert = {alert}/>
       <div className="container my-3">
-      <Switch>
-          <Route path="/about">
+      {/* <Switch> */}
+          {/* <Route path="/about">
             <About />
-          </Route>
-          <Route path="/">
+          </Route> */}
+          {/* <Route path="/"> */}
           <TextForm showAlert = {showAlert}heading = "Enter Your Text To analyze below" mode = {mode}/>
-          </Route>
-      </Switch>
+          {/* </Route>
+      </Switch> */}
       </div>
-      </Router>
+      {/* </Router> */}
     </>
   );
 }
